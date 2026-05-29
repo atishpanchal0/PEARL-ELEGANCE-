@@ -1,0 +1,6 @@
+{
+  "name": "Pearl Elegance Parking",
+  "description": "A digital parking manager to store, search, and manage society vehicle records.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
